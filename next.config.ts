@@ -15,6 +15,8 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  output: "export",
+  basePath: process.env.GITHUB_ACTIONS ? "/CV-projet-ecologie" : "",
 };
 
 export default nextConfig;
