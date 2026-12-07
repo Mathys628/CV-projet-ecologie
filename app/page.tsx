@@ -106,7 +106,6 @@ export default function Home() {
         <div className="timeline">
           {experiences.map((item, index) => (
             <article className="timeline-item" key={item.title}>
-              <div className="timeline-index">0{index + 1}</div>
               <div className="timeline-content">
                 <div className="item-heading">
                   <h3>{item.title}</h3>
@@ -146,8 +145,7 @@ export default function Home() {
           <div className="skills-grid">
             {skills.map((skill) => (
               <div className="skill-card" key={skill.name}>
-                <span className="skill-category">{skill.level}</span>
-                <h3>{skill.name}</h3>
+                <h3 data-category={skill.level}>{skill.name}</h3>
               </div>
             ))}
           </div>
