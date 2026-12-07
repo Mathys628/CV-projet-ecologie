@@ -80,8 +80,6 @@ export default function Home() {
           <div className="hero-card-line" />
           <p className="hero-card-label">Curieux · Rigoureux · Créatif</p>
           <p className="hero-card-note">Développement web, programmation et systèmes d’information.</p>
-          <span className="card-orbit orbit-one" />
-          <span className="card-orbit orbit-two" />
         </div>
       </section>
 
