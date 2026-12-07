@@ -1,12 +1,22 @@
+
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   experimental: {
     agentFeedback: true,
   },
-  cacheComponents: true,
-  partialPrefetching: true,
+
+  // Désactive les fonctionnalités incompatibles avec l'export statique
+  cacheComponents: false,
+
+  // Génération du site statique pour GitHub Pages
+  output: "export",
+
+  // Nom exact de ton dépôt GitHub
+  basePath: process.env.GITHUB_ACTIONS
+    ? "/CV-projet-ecologie"
+    : "",
+
   turbopack: {
     rules: {
       "*.css": {
@@ -15,8 +25,6 @@ const nextConfig: NextConfig = {
       },
     },
   },
-  output: "export",
-  basePath: process.env.GITHUB_ACTIONS ? "/CV-projet-ecologie" : "",
 };
 
 export default nextConfig;
