@@ -59,7 +59,7 @@ export default function Home() {
 
       <section className="hero section-wrap" id="accueil">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="status-dot" /> BUT Informatique — 3e année</p>
+          <p className="eyebrow status">BUT Informatique — 3e année</p>
           <h1>Bonjour, moi c’est <span>Mathys Gaspard.</span></h1>
           <p className="hero-text">
             Étudiant en informatique à l’IUT de Lens, j’aime concevoir des
@@ -77,7 +77,6 @@ export default function Home() {
         </div>
         <div className="hero-card" aria-label="Présentation">
           <div className="monogram">MG</div>
-          <div className="hero-card-line" />
           <p className="hero-card-label">Curieux · Rigoureux · Créatif</p>
           <p className="hero-card-note">Développement web, programmation et systèmes d’information.</p>
         </div>
@@ -85,7 +84,6 @@ export default function Home() {
 
       <section className="intro-band">
         <div className="section-wrap intro-grid">
-          <div>
             <h2 id="profil">L’informatique pour <span>créer et résoudre.</span></h2>
             <p>
               Au fil de ma formation, j’ai travaillé sur des applications web,
@@ -93,18 +91,13 @@ export default function Home() {
               réflexion technique que la collaboration nécessaire pour mener
               un projet à bien.
             </p>
-          </div>
         </div>
       </section>
 
       <section className="section-wrap content-section" id="experiences">
-        <div className="section-heading">
-          <div>
-            <h2>Expériences & projets</h2>
-          </div>
-        </div>
+        <h2 className="section-heading">Expériences & projets</h2>
         <div className="timeline">
-          {experiences.map((item, index) => (
+          {experiences.map((item) => (
             <article className="timeline-item" key={item.title}>
               <div className="timeline-content">
                 <div className="item-heading">
@@ -119,7 +112,6 @@ export default function Home() {
             </article>
           ))}
           <article className="timeline-item">
-            <div className="timeline-index">05</div>
             <div className="timeline-content">
               <div className="item-heading">
                 <h3>Jeu Pong — projet personnel</h3>
@@ -137,27 +129,19 @@ export default function Home() {
 
       <section className="skills-section" id="competences">
         <div className="section-wrap">
-          <div className="section-heading">
-            <div>
-              <h2>Compétences techniques</h2>
-            </div>
-          </div>
-          <div className="skills-grid">
+          <h2 className="section-heading">Compétences techniques</h2>
+          <ul className="skills-grid">
             {skills.map((skill) => (
-              <div className="skill-card" key={skill.name}>
-                <h3 data-category={skill.level}>{skill.name}</h3>
-              </div>
+              <li className="skill-card" key={skill.name} data-category={skill.level}>
+                {skill.name}
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
       <section className="section-wrap content-section education-section" id="formation">
-        <div className="section-heading">
-          <div>
-            <h2>Formation</h2>
-          </div>
-        </div>
+        <h2 className="section-heading">Formation</h2>
         <div className="education-list">
           <article className="education-item">
             <div><h3>IUT de Lens</h3><p>Bachelor Universitaire de Technologie (BUT) Informatique — troisième année en cours.</p></div>
@@ -189,9 +173,7 @@ export default function Home() {
 
       <footer className="footer" id="contact">
         <div className="section-wrap footer-inner">
-          <div>
-            <h2>Contact</h2>
-          </div>
+          <h2>Contact</h2>
           <div className="contact-links">
             <a href="mailto:gaspardmathys5@gmail.com">gaspardmathys5@gmail.com</a>
             <a href="tel:+33767287728">+33 7 67 28 77 28 </a>
